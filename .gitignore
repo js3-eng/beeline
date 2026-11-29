@@ -1,0 +1,7 @@
+# Personal or third-party artwork: never publish
+data/my-account.json
+data/img/
+data/images.json
+test/
+dist/
+_site/

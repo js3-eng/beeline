@@ -1,0 +1,12 @@
+{
+  "v": 1, "name": "Example hive", "source": "Made-up numbers for looking around.", "beeCount": 32,
+  "inv": { "Honey": 182000000, "Glue": 9, "Glitter": 14, "Enzymes": 31, "Oil": 22, "Red Extract": 38, "Blue Extract": 16, "Royal Jelly": 240, "Star Jelly": 2, "Strawberry": 2100, "Blueberry": 860, "Pineapple": 640, "Sunflower Seed": 1900, "Gumdrops": 410, "Moon Charm": 160, "Magic Bean": 6, "Stinger": 41, "Ticket": 320, "Treat": 8400, "Soft Wax": 18 },
+  "owned": { "Porcelain Dipper": true, "Porcelain Port-O-Hive": true, "Mondo Belt Bag": true, "Beekeeper's Boots": true, "Beekeeper's Mask": true, "Riley Guard": true },
+  "equipped": { "tool": "Porcelain Dipper", "bag": "Porcelain Port-O-Hive", "belt": "Mondo Belt Bag", "boots": "Beekeeper's Boots", "hat": "Beekeeper's Mask", "guardL": "Riley Guard" },
+  "planters": { "Paper Planter": 3, "Plastic Planter": 1, "Candy Planter": 1, "Red Clay Planter": 1 },
+  "hive": { "slots": 33, "cells": [ {"b":"Basic Bee","l":8}, {"b":"Rad Bee","l":8}, {"b":"Rad Bee","l":8,"g":true}, {"b":"Rascal Bee","l":8}, {"b":"Hasty Bee","l":8}, {"b":"Bomber Bee","l":8}, {"b":"Brave Bee","l":8}, {"b":"Looker Bee","l":8}, {"b":"Stubborn Bee","l":8}, {"b":"Bumble Bee","l":7}, {"b":"Cool Bee","l":7}, {"b":"Fire Bee","l":8}, {"b":"Fire Bee","l":8}, {"b":"Rage Bee","l":8}, {"b":"Rage Bee","l":8,"g":true}, {"b":"Riley Bee","l":8}, {"b":"Honey Bee","l":8}, {"b":"Commander Bee","l":8}, {"b":"Demo Bee","l":8}, {"b":"Shocked Bee","l":8}, {"b":"Exhausted Bee","l":8}, {"b":"Bubble Bee","l":7}, {"b":"Bucko Bee","l":7}, {"b":"Frosty Bee","l":6}, {"b":"Lion Bee","l":9}, {"b":"Demon Bee","l":9}, {"b":"Shy Bee","l":9}, {"b":"Music Bee","l":9}, {"b":"Baby Bee","l":9}, {"b":"Spicy Bee","l":10}, {"b":"Tabby Bee","l":10}, {"b":"Puppy Bee","l":10} ] },
+  "quests": [ { "id": "Panda Bear/Colossal Combat", "prog": [] }, { "id": "Black Bear/You Blue It", "prog": [120000000, 8000000, 0] }, { "id": "Gifted Riley Bee/Riley Bee: Mushrooms", "prog": [5400000] } ],
+  "done": { "Gifted Riley Bee": 3 },
+  "goals": [ { "type": "equip", "id": "Fire Mask" }, { "type": "equip", "id": "Crimson Guard" }, { "type": "slot", "id": "Hive slot", "n": 34 } ],
+  "style": { "mode": "mixed", "color": "Red", "robux": false, "honeyHour": 45000000 }, "flags": {}, "amulets": [], "buffs": {}, "reserve": {}, "log": []
+}
