@@ -76,6 +76,7 @@
     const s = S(), bees = E.parseNum(s.bees), honey = E.parseNum(s.honey);
     if (s.fresh) { App.P = E.blank(); App.P.name = 'My hive'; App.isExample = false; App.hist = []; }
     App.commit('All set', P => { if (bees) { P.beeCount = bees; P.hive.slots = Math.max(P.hive.slots || 25, Math.min(50, bees)); } if (honey !== undefined) P.inv.Honey = honey; P.style.color = s.color; P.style.mode = s.mode; for (const n of s.goals) if (!P.goals.some(g => g.id === n)) P.goals.push({ type: 'equip', id: n }); }, true);
+    if (s.fresh) App.save(); // commit skips saving when every screen was skipped
     App.close(); App.go('plan'); App.toast('All set. Start with the card at the top.');
   };
 })(globalThis);
