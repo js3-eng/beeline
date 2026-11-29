@@ -1,7 +1,6 @@
-# Personal or third-party artwork: never publish
+# Never publish: personal data, tests that use it, build output
 data/my-account.json
 data/img/
-data/images.json
 test/
 dist/
 _site/
